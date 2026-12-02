@@ -81,4 +81,7 @@ Vengo del desarrollo (Android, Angular, Node.js) y del soporte de sistemas y red
 
 ## 📫 Contacto
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ezequielvargasb11@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ezequiel-vargas-berrocal-5124b1258/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ezequielvargasb11@gmail.com)
+
+📧 **ezequielvargasb11@gmail.com** · 💼 [linkedin.com/in/ezequiel-vargas-berrocal](https://www.linkedin.com/in/ezequiel-vargas-berrocal-5124b1258/)
