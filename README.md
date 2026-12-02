@@ -6,7 +6,7 @@ Técnico Superior en **DAM** y ahora cursando la **especialización en Cibersegu
 Vengo del desarrollo (Android, Angular, Node.js) y del soporte de sistemas y redes, y ahora estoy aprendiendo a **atacar, defender e investigar** esos mismos sistemas.
 
 - 🔐 Ahora mismo: **bastionado de sistemas Linux, hacking ético, análisis forense, gestión de incidentes y normativa** (MAGERIT / PILAR, RGPD)
-- 🏆 Coordiné **[IRIS](https://github.com/Ezequielvb/Iris)**: **Premio Innosocial, Mención Especial Talento Joven**
+- 🏆 Coordiné **[IRIS](https://www.irisapp.es/)**: **Premio Innosocial, Mención Especial Talento Joven**
 - 🧠 Documento todo lo que aprendo en una **bóveda de Obsidian**: apuntes, chuletas, laboratorios y CTFs
 - 💼 Busco mi primer puesto como **desarrollador junior, técnico de soporte IT o analista de ciberseguridad junior**
 - 📍 Málaga, España
@@ -63,7 +63,7 @@ Vengo del desarrollo (Android, Angular, Node.js) y del soporte de sistemas y red
 
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
-| 🏆 [**IRIS**](https://github.com/Ezequielvb/Iris) | Plataforma web y app móvil para prevenir la violencia de género, con chatbot de IA. **Coordinador** de un equipo de 4. Premio Innosocial, Mención Especial Talento Joven | Angular · Capacitor · Gemini API |
+| 🏆 [**IRIS**](https://www.irisapp.es/) | Plataforma educativa web y app móvil para prevenir la violencia de género, con simulador de chat e IA. **Coordinador** de un equipo de 4. Premio Innosocial, Mención Especial Talento Joven · [web](https://github.com/javana24/Iris) · [app Android](https://github.com/javana24/IRISAPPMOVIL) · [backend](https://github.com/javana24/iris-node) | Angular · Kotlin · Compose · Node.js · IA |
 | 🛡️ **Círculo Seguro** *(hackathon 25N, 2026)* | Red de apoyo anónima y moderada para víctimas de violencia, con **seguridad desde el diseño**: acceso por invitación, app camuflada, salida rápida y cifrado de extremo a extremo | Diseño de producto · Privacidad |
 | 🗺️ [**MapTuu**](https://github.com/Ezequielvb/Proyecto-Intermodular-MappTuu) | Proyecto fin de ciclo DAM: app de actividades y planes geolocalizados ([app Android](https://github.com/Ezequielvb/MappTuu)) | Kotlin · Compose · Hilt · Room |
 | 📶 [**WiffiMapper**](https://github.com/Ezequielvb/WiffiMapper) | Mide la señal WiFi sobre planos y genera mapas de cobertura | Kotlin · Room · Hilt |
