@@ -64,11 +64,8 @@ Vengo del desarrollo (Android, Angular, Node.js) y del soporte de sistemas y red
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
 | 🏆 [**IRIS**](https://www.irisapp.es/) | Plataforma educativa web y app móvil para prevenir la violencia de género, con simulador de chat e IA. **Coordinador** de un equipo de 4. Premio Innosocial, Mención Especial Talento Joven · [web](https://github.com/javana24/Iris) · [app Android](https://github.com/javana24/IRISAPPMOVIL) · [backend](https://github.com/javana24/iris-node) | Angular · Kotlin · Compose · Node.js · IA |
-| 🛡️ **Círculo Seguro** *(hackathon 25N, 2026)* | Red de apoyo anónima y moderada para víctimas de violencia, con **seguridad desde el diseño**: acceso por invitación, app camuflada, salida rápida y cifrado de extremo a extremo | Diseño de producto · Privacidad |
-| 🗺️ [**MapTuu**](https://github.com/Ezequielvb/Proyecto-Intermodular-MappTuu) | Proyecto fin de ciclo DAM: app de actividades y planes geolocalizados ([app Android](https://github.com/Ezequielvb/MappTuu)) | Kotlin · Compose · Hilt · Room |
-| 📶 [**WiffiMapper**](https://github.com/Ezequielvb/WiffiMapper) | Mide la señal WiFi sobre planos y genera mapas de cobertura | Kotlin · Room · Hilt |
-| ⚙️ [**node-server-example**](https://github.com/Ezequielvb/node-server-example) | API REST construida por versiones, con Docker y tests | Node.js · Express · Prisma · PostgreSQL |
-| 🔑 [**practica-github**](https://github.com/Ezequielvb/practica-github) | Commits firmados con GPG, hooks y GitHub Actions | Git · GPG · CI |
+| 🗺️ [**MapTuu**](https://vercel-angular-mapp-tuu.vercel.app/) | Proyecto fin de ciclo DAM, hecho en equipo: plataforma de actividades y planes geolocalizados con web, app Android, API REST documentada con Swagger y analítica en Power BI · [web](https://github.com/Jose-AntonioT8/vercelAngularMappTuu) · [app Android](https://github.com/Jose-AntonioT8/androidMappTuu) · [API](https://github.com/Jose-AntonioT8/vercelNodeMappTuu) · [documentación](https://github.com/Ezequielvb/Proyecto-Intermodular-MappTuu) | Angular · Tailwind · Kotlin · Node.js · Firebase · Vercel |
+| 📶 [**WiffiMapper**](https://github.com/Ezequielvb/WiffiMapper) | App Android que mide la señal WiFi sobre planos y genera mapas de cobertura por proyecto | Kotlin · Room · Hilt |
 
 ## 💼 Experiencia
 
